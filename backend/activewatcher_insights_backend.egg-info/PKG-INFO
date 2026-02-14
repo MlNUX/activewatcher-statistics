@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: activewatcher-insights-backend
+Version: 0.1.0
+Summary: FastAPI analytics backend for ActiveWatcher
+Requires-Python: >=3.11
+Requires-Dist: duckdb>=1.1.0
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: pydantic>=2.8.0
+Requires-Dist: uvicorn[standard]>=0.30.0

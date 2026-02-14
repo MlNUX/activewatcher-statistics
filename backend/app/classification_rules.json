@@ -1,0 +1,315 @@
+{
+  "categories": [
+    "uni_studium",
+    "uni_orga",
+    "coding_dev",
+    "recherche",
+    "kommunikation",
+    "social",
+    "unterhaltung",
+    "shopping",
+    "system",
+    "unknown"
+  ],
+  "focus_labels": [
+    "focused",
+    "neutral",
+    "distracting",
+    "system",
+    "unknown",
+    "afk"
+  ],
+  "domain_rules": [
+    {
+      "match": "equals",
+      "pattern": "ilias.studium.kit.edu",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.99,
+      "reason": "KIT ILIAS"
+    },
+    {
+      "match": "equals",
+      "pattern": "gitlab.kit.edu",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.97,
+      "reason": "KIT GitLab"
+    },
+    {
+      "match": "equals",
+      "pattern": "www.informatik.kit.edu",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.97,
+      "reason": "KIT Informatik"
+    },
+    {
+      "match": "equals",
+      "pattern": "idp.scc.kit.edu",
+      "category": "uni_orga",
+      "focus_label": "neutral",
+      "confidence": 0.96,
+      "reason": "KIT Login"
+    },
+    {
+      "match": "equals",
+      "pattern": "fels.scc.kit.edu",
+      "category": "uni_orga",
+      "focus_label": "neutral",
+      "confidence": 0.96,
+      "reason": "KIT Service"
+    },
+    {
+      "match": "equals",
+      "pattern": "github.com",
+      "category": "coding_dev",
+      "focus_label": "focused",
+      "confidence": 0.96,
+      "reason": "GitHub"
+    },
+    {
+      "match": "equals",
+      "pattern": "localhost:8712",
+      "category": "coding_dev",
+      "focus_label": "focused",
+      "confidence": 0.95,
+      "reason": "Local development service"
+    },
+    {
+      "match": "equals",
+      "pattern": "localhost:5173",
+      "category": "coding_dev",
+      "focus_label": "focused",
+      "confidence": 0.95,
+      "reason": "Frontend dev server"
+    },
+    {
+      "match": "equals",
+      "pattern": "chatgpt.com",
+      "category": "recherche",
+      "focus_label": "focused",
+      "confidence": 0.86,
+      "reason": "AI assistant"
+    },
+    {
+      "match": "equals",
+      "pattern": "auth.openai.com",
+      "category": "recherche",
+      "focus_label": "neutral",
+      "confidence": 0.8,
+      "reason": "OpenAI auth"
+    },
+    {
+      "match": "equals",
+      "pattern": "search.brave.com",
+      "category": "recherche",
+      "focus_label": "focused",
+      "confidence": 0.9,
+      "reason": "Search"
+    },
+    {
+      "match": "equals",
+      "pattern": "www.youtube.com",
+      "category": "unterhaltung",
+      "focus_label": "distracting",
+      "confidence": 0.88,
+      "reason": "Video platform"
+    },
+    {
+      "match": "equals",
+      "pattern": "aniworld.to",
+      "category": "unterhaltung",
+      "focus_label": "distracting",
+      "confidence": 0.95,
+      "reason": "Streaming"
+    },
+    {
+      "match": "equals",
+      "pattern": "www.twitch.tv",
+      "category": "unterhaltung",
+      "focus_label": "distracting",
+      "confidence": 0.94,
+      "reason": "Streaming"
+    },
+    {
+      "match": "equals",
+      "pattern": "discord.com",
+      "category": "kommunikation",
+      "focus_label": "neutral",
+      "confidence": 0.9,
+      "reason": "Chat"
+    },
+    {
+      "match": "equals",
+      "pattern": "www.amazon.de",
+      "category": "shopping",
+      "focus_label": "distracting",
+      "confidence": 0.96,
+      "reason": "Shopping"
+    },
+    {
+      "match": "equals",
+      "pattern": "chrome://newtab",
+      "category": "system",
+      "focus_label": "neutral",
+      "confidence": 0.9,
+      "reason": "Browser new tab"
+    },
+    {
+      "match": "equals",
+      "pattern": "newtab",
+      "category": "system",
+      "focus_label": "neutral",
+      "confidence": 0.88,
+      "reason": "Browser new tab"
+    },
+    {
+      "match": "equals",
+      "pattern": "file://",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.76,
+      "reason": "Local document"
+    }
+  ],
+  "url_rules": [
+    {
+      "match": "contains",
+      "pattern": "/5_kit/",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.93,
+      "reason": "KIT folder in URL"
+    },
+    {
+      "match": "contains",
+      "pattern": "nextcloud/obsidian",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.88,
+      "reason": "Obsidian knowledge docs"
+    },
+    {
+      "match": "contains",
+      "pattern": "primevideo",
+      "category": "unterhaltung",
+      "focus_label": "distracting",
+      "confidence": 0.97,
+      "reason": "Prime Video"
+    }
+  ],
+  "title_rules": [
+    {
+      "match": "contains",
+      "pattern": "kit-ilias",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.95,
+      "reason": "ILIAS content title"
+    },
+    {
+      "match": "contains",
+      "pattern": "vorlesung",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.9,
+      "reason": "Lecture content"
+    },
+    {
+      "match": "contains",
+      "pattern": "youtube",
+      "category": "unterhaltung",
+      "focus_label": "distracting",
+      "confidence": 0.8,
+      "reason": "Video title"
+    },
+    {
+      "match": "contains",
+      "pattern": "amazon",
+      "category": "shopping",
+      "focus_label": "distracting",
+      "confidence": 0.88,
+      "reason": "Shopping title"
+    }
+  ],
+  "app_rules": [
+    {
+      "match": "contains",
+      "pattern": "obsidian",
+      "category": "uni_studium",
+      "focus_label": "focused",
+      "confidence": 0.94,
+      "reason": "Notes app"
+    },
+    {
+      "match": "equals",
+      "pattern": "code",
+      "category": "coding_dev",
+      "focus_label": "focused",
+      "confidence": 0.97,
+      "reason": "VS Code"
+    },
+    {
+      "match": "contains",
+      "pattern": "kitty",
+      "category": "coding_dev",
+      "focus_label": "focused",
+      "confidence": 0.9,
+      "reason": "Terminal"
+    },
+    {
+      "match": "contains",
+      "pattern": "vesktop",
+      "category": "kommunikation",
+      "focus_label": "neutral",
+      "confidence": 0.85,
+      "reason": "Chat client"
+    },
+    {
+      "match": "contains",
+      "pattern": "whatsdesk",
+      "category": "kommunikation",
+      "focus_label": "neutral",
+      "confidence": 0.85,
+      "reason": "Messaging"
+    },
+    {
+      "match": "contains",
+      "pattern": "dolphin",
+      "category": "system",
+      "focus_label": "neutral",
+      "confidence": 0.8,
+      "reason": "File manager"
+    },
+    {
+      "match": "contains",
+      "pattern": "thunderbird",
+      "category": "kommunikation",
+      "focus_label": "neutral",
+      "confidence": 0.9,
+      "reason": "Email"
+    },
+    {
+      "match": "equals",
+      "pattern": "__no_focus__",
+      "category": "system",
+      "focus_label": "unknown",
+      "confidence": 0.85,
+      "reason": "No focused window"
+    }
+  ],
+  "browser_apps": [
+    "brave-browser",
+    "chrome",
+    "google-chrome",
+    "firefox",
+    "chromium"
+  ],
+  "focus_session": {
+    "distraction_seconds": 90,
+    "switch_burst_count": 3,
+    "switch_burst_window_minutes": 5,
+    "timeline_step_seconds": 60
+  }
+}
